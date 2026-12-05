@@ -4,7 +4,7 @@ const CALENDAR_DAYS = [
   {
     day: 5,
     title: "L'inizio della nostra magia",
-    photo: "foto/giorno5.jpeg",
+    photo: "giorno5.jpeg",
     story: `Buon 5 dicembre, amore mio.
 
 Se stai leggendo queste righe significa che il nostro piccolo conto alla rovescia verso il Natale è ufficialmente iniziato. Ho voluto creare questo posto segreto, lontano da tutto il resto, solo per te: venti caselle, una per ogni giorno fino alla Vigilia, per ricordarti quanto sei diventata fondamentale nella mia vita.
@@ -44,7 +44,7 @@ Voglio che tu sappia che, qualunque cosa succeda là fuori, io sono dalla tua pa
   {
     day: 8,
     title: "Quella sera a cena con te",
-    photo: "foto/giorno8.jpeg",
+    photo: "giorno8.jpeg",
     story: `Ho scelto questa foto perché racconta perfettamente una delle cose che amo di più di noi: la semplicità con cui anche una cena normale diventa una serata indimenticabile.
 
 Ti guardavo dall'altra parte del tavolo, con quel sorriso dolce e gli occhi che brillavano sotto le luci della strada, e pensavo a quanto fossi bellissima. Tu forse eri concentrata sul tuo piatto, ma io in quel momento stavo semplicemente ringraziando di averti lì davanti a me, tutta per me.`
@@ -82,7 +82,7 @@ Vediamo se indovini qual è il piatto che mi fa perdere la testa ogni volta che 
   {
     day: 11,
     title: "Noi due senza filtri",
-    photo: "foto/giorno11.jpeg",
+    photo: "giorno11.jpeg",
     story: `Tra tutte le foto serie e romantiche che abbiamo, questa in ascensore resta una delle mie preferite in assoluto.
 
 Perché l'amore vero non è fatto solo di frasi perfette, ma soprattutto della libertà di fare gli scemi insieme, di ridere fino alle lacrime per una linguaccia allo specchio e di sentirsi completamente se stessi senza dover mai fingere. Con te ogni momento, anche un viaggio di dieci secondi in ascensore, diventa un ricordo da conservare.`
@@ -120,7 +120,7 @@ Mettiamo alla prova la tua memoria sulla data in cui è iniziato ufficialmente i
   {
     day: 14,
     title: "Prima del primo bacio",
-    photo: "foto/giorno14.jpeg",
+    photo: "giorno14.jpeg",
     story: `Guarda bene questa foto, Cate. Eravamo in discoteca insieme, parlavamo vicinissimi in mezzo alla musica e alla gente, eppure dentro di me c'era un silenzio pieno di batticuore.
 
 In quel preciso istante non avevamo ancora avuto il coraggio di darci il nostro primo bacio, ma la tensione dolce tra di noi si sentiva nell'aria. Ti guardavo sorridere mentre mi parlavi e pensavo solo: "Non voglio più andarmene da qui". Se solo avessimo saputo tutto quello che sarebbe nato da quegli sguardi...`
@@ -158,7 +158,7 @@ Indovina cos'è che mi fa impazzire più di tutto di te...`,
   {
     day: 17,
     title: "Il nostro sogno sotto le luci di Parigi",
-    photo: "foto/giorno17.jpg",
+    photo: "giorno17.jpg",
     story: `Chiudi gli occhi per un secondo e immaginaci lì, mano nella mano, con la Torre Eiffel illuminata davanti a noi e l'aria frizzante della sera.
 
 Parigi è il nostro grande sogno nel cassetto, e voglio che questa casella sia una promessa scritta nero su bianco: prima o poi prenderemo quell'aereo, cammineremo lungo la Senna e trasformeremo questa foto in un nostro selfie reale. Perché con te ogni posto del mondo diventa ancora più magico.`
@@ -196,7 +196,7 @@ Vediamo se ti ricordi chi tra noi due ha avuto il coraggio di dirlo per primo...
   {
     day: 20,
     title: "Noi due a Londra",
-    photo: "foto/giorno20.jpeg",
+    photo: "giorno20.jpeg",
     story: `Dopo aver sognato Parigi qualche giorno fa, oggi torno a uno dei ricordi più belli che abbiamo già vissuto insieme: noi due a Londra, sul ponte di Westminster con il Big Ben alle nostre spalle.
 
 Guardo questa foto e rivedo tutta la felicità di quei giorni. Essere lì con te, perderci tra le strade della città e scattare foto insieme mi ha fatto capire che non importa la meta: sei tu la mia avventura preferita.`
@@ -232,7 +232,7 @@ Mi piace pensare a tutto quello che abbiamo costruito in questo 2026: dal primo 
   {
     day: 23,
     title: "La mia dormigliona preferita",
-    photo: "foto/giorno23.jpeg",
+    photo: "giorno23.jpeg",
     story: `Manca solo un giorno alla Vigilia, e oggi voglio dedicare questa casella a uno dei miei momenti preferiti in assoluto di quando stiamo insieme.
 
 Guarda quanto sei tenera in questa foto: sei la mia dormigliona preferita, e non hai idea di quanto mi piaccia farti addormentare piano piano con i miei bacini, vedendoti rilassare tra le mie braccia finché non crolli dal sonno.
@@ -242,7 +242,7 @@ SECONDO INDIZIO SUL REGALO DI NATALE: Non è qualcosa che si mangia, ma è qualc
   {
     day: 24,
     title: "Buon Natale, amore mio! 🎄❤️",
-    photo: "foto/giorno24.jpeg",
+    photo: "giorno24.jpeg",
     story: `Siamo arrivati al 24 dicembre, l'ultima casella di questo nostro calendario dell'avvento.
 
 Spero che in questi venti giorni ogni singola apertura ti abbia strappato un sorriso, fatto battere un po' più forte il cuore e ricordato quanto sei importante per me. Guardaci in questa foto in versione natalizia: tra risate, viaggi, pasta pancetta e zucchine, baci infiniti e sogni ancora da realizzare, non potrei chiedere compagnia migliore per questo Natale e per tutta la vita.
